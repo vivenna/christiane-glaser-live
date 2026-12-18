@@ -1,0 +1,51 @@
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("../assets/fonts/atkinson-hyperlegible-next-latin-ext.woff2") format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("../assets/fonts/atkinson-hyperlegible-next-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --blau: #1D4E89; --navy: #12325A; --blau-hell: #E8EFF7; --blau-linie: #8FA9C9;
+  --grau: #F4F6F9; --linie: #DCE3EB; --text: #1B2533; --text-2: #4B5868;
+  --schrift: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: var(--schrift); font-size: 1.03rem; line-height: 1.65; color: var(--text); background: #fff; overflow-wrap: break-word; }
+h1, h2 { color: var(--navy); line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.015em; }
+h1 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+h2 { font-size: 1.3rem; display: flex; align-items: center; gap: .6rem; }
+p { margin: 0 0 .9em; }
+a { color: var(--blau); text-underline-offset: .2em; }
+a:hover { color: var(--navy); }
+:focus-visible { outline: 3px solid var(--blau); outline-offset: 3px; border-radius: 4px; }
+.breite { width: 100%; max-width: 46rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 2.5rem); }
+.icon { width: 1.3em; height: 1.3em; flex: none; }
+
+.kopf { border-bottom: 1px solid var(--linie); }
+.marke { display: flex; align-items: center; gap: .8rem; padding-block: 1rem; color: var(--navy); }
+.marke img { width: 48px; height: 48px; }
+.marke-text { display: flex; flex-direction: column; line-height: 1.2; }
+.marke-name { font-weight: 700; font-size: 1.2rem; }
+.marke-zusatz { font-size: .85rem; color: var(--text-2); }
+
+main { flex: 1; padding-block: clamp(2rem, 6vw, 4rem); }
+.vorzeile { display: flex; align-items: center; gap: .65rem; font-size: .92rem; font-weight: 700; letter-spacing: .02em; color: var(--text-2); margin-bottom: .9rem; }
+.vorzeile > span { width: 20px; height: 2px; background: var(--blau); border-radius: 2px; box-shadow: 0 -6px 0 var(--blau-linie), 0 6px 0 var(--blau-linie); flex: none; }
+.einleitung { font-size: 1.12rem; color: var(--text-2); max-width: 36em; }
+
+.baustelle-band { height: 14px; margin-block: 2rem; border-radius: 4px; background: repeating-linear-gradient(-45deg, #F2B705 0 18px, #1B2533 18px 36px); }
+
+.urlaub { background: #FFF6DB; border: 2px solid #C98F00; border-radius: 14px; padding: 1.5rem 1.6rem; }
+.urlaub h2 { color: #4D3600; }
+.urlaub .icon { color: #845400; }
+.urlaub .zeitraum { font-size: clamp(1.35rem, 1rem + 1.6vw, 1.8rem); font-weight: 700; color: var(--navy); line-height: 1.25; margin-bottom: .5em; }
+.urlaub p:last-child { margin-bottom: 0; }
+
+.karten { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+@media (min-width: 40em) { .karten { grid-template-columns: 1fr 1fr; } }
+.karte { background: var(--grau); border-radius: 14px; padding: 1.4rem 1.5rem; }
+.karte p:last-child { margin-bottom: 0; }
+.telefon { display: inline-flex; align-items: center; gap: .5rem; min-height: 48px; font-weight: 700; font-size: 1.3rem; color: var(--navy); text-decoration: none; font-variant-numeric: tabular-nums; }
+.telefon:hover { text-decoration: underline; }
+.notfall { margin-top: 1.5rem; font-size: .95rem; color: var(--text-2); }
+
+.fuss { border-top: 1px solid var(--linie); padding-block: 1.25rem; font-size: .9rem; color: var(--text-2); }
+.fuss p { margin: 0; }
